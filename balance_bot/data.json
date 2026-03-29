@@ -1,0 +1,23 @@
+{
+  "polling": {
+    "interval": 30
+  },
+
+  "wallets": [
+    {
+      "address": "YOUR_WALLET_ADDRESS",
+      "network": "NETWORK_NAME"
+    }
+  ],
+
+  "tokens": [
+    {
+      "symbol": "TOKEN_SYMBOL",
+      "contract": "TOKEN_CONTRACT_ADDRESS"
+    }
+  ],
+
+  "explorers": {
+    "NETWORK_NAME": "EXPLORER_URL"
+  }
+}
